@@ -52,7 +52,20 @@ class ProfilesTest(unittest.TestCase):
                 _, rules, _ = profile(path)
                 self.assertTrue(rules[0].startswith('⛔ 广告,'))
                 self.assertTrue(rules[1].startswith('🚫 屏蔽,'))
-                self.assertTrue(rules[2].startswith(DOMESTIC + ','))
+                domestic_index = next(i for i, rule in enumerate(rules)
+                                      if rule.startswith(DOMESTIC + ',') and ',[]GEOIP,' not in rule)
+                microsoft = [i for i, rule in enumerate(rules)
+                             if rule.startswith('🪟 Microsoft,')]
+                self.assertEqual(len(microsoft), 1)
+                github_index = next(i for i, rule in enumerate(rules)
+                                    if rule.startswith('📘 GitHub,'))
+                self.assertLess(github_index, microsoft[0])
+                self.assertLess(microsoft[0], domestic_index)
+                self.assertIn('/Microsoft/Microsoft.list,86400', rules[microsoft[0]])
+                self.assertTrue(rules[domestic_index - 1].startswith('🔧 测试工具,'))
+                foreign_index = next(i for i, rule in enumerate(rules)
+                                     if rule.startswith('🌍 国外,'))
+                self.assertEqual(domestic_index + 1, foreign_index)
                 self.assertEqual(rules[-1], FINAL + ',[]FINAL')
                 self.assertEqual(sum(',[]FINAL' in x or ',[]MATCH' in x for x in rules), 1)
                 self.assertEqual(sum(x.startswith(DOMESTIC + ',') for x in rules), 2)
@@ -64,11 +77,15 @@ class ProfilesTest(unittest.TestCase):
         for path in self.paths:
             with self.subTest(profile=path.name):
                 _, rules, _ = profile(path)
+                domestic_rules = [rule for rule in rules
+                                  if rule.startswith(DOMESTIC + ',') and ',[]GEOIP,' not in rule]
+                self.assertEqual(len(domestic_rules), 1)
+                domestic_rule = domestic_rules[0]
                 if path.name in MIHOMO:
-                    self.assertEqual(rules[2], DOMESTIC + ',[]GEOSITE,cn')
+                    self.assertEqual(domestic_rule, DOMESTIC + ',[]GEOSITE,cn')
                 else:
-                    self.assertIn(',clash-domain:https://', rules[2])
-                    self.assertIn('/China/China_Domain.yaml,86400', rules[2])
+                    self.assertIn(',clash-domain:https://', domestic_rule)
+                    self.assertIn('/China/China_Domain.yaml,86400', domestic_rule)
                     self.assertFalse(any('GEOSITE' in x for x in rules))
 
     def test_defaults_domestic_direct_final_proxy(self):
@@ -77,6 +94,12 @@ class ProfilesTest(unittest.TestCase):
                 _, _, groups = profile(path)
                 self.assertEqual(groups[DOMESTIC][0], 'select')
                 self.assertEqual(groups[DOMESTIC][1][0], '[]DIRECT')
+                self.assertEqual(groups['🪟 Microsoft'][0], 'select')
+                self.assertEqual(groups['🪟 Microsoft'][1][0], '[]DIRECT')
+                microsoft_choices = [item.split(',img-url=', 1)[0]
+                                     for item in groups['🪟 Microsoft'][1]]
+                for choice in ['[]所有-手动', '[]美国-自动', '[]REJECT']:
+                    self.assertIn(choice, microsoft_choices)
                 self.assertEqual(groups[FINAL][0], 'select')
                 self.assertEqual(groups[FINAL][1][0], '[]' + DNS_PROXY)
                 for choice in ['[]DIRECT', '[]所有-手动', '[]REJECT']:
@@ -127,6 +150,7 @@ class ProfilesTest(unittest.TestCase):
         lines, _, groups = profile(ROOT / 'Clash_qx.ini')
         self.assertIn('quanx_rule_base=base/templates/quanx_custom.conf', lines)
         self.assertIn(',img-url=', groups[FINAL][1][-1])
+        self.assertIn(',img-url=', groups['🪟 Microsoft'][1][-1])
         self.assertIn('clash.external_ui=/etc/mihomo/ui', profile(ROOT / 'Clash_fn.ini')[0])
         self.assertNotIn('clash.external_ui=/etc/mihomo/ui', profile(ROOT / 'Clash_wrt.ini')[0])
 

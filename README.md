@@ -9,15 +9,22 @@ asdlokj1qpi23/subconverter forked from tindy2013/subconverter，区别是asdlokj
 
 ## 国内分流与独立兜底
 
-所有 INI 使用相同分工：
+所有六个 INI 使用服务规则优先的顺序：
 
 1. 广告／屏蔽规则。
-2. 国内纯域名规则 → `➡️ 国内`（默认 `DIRECT`）。
-3. 原有服务及 IP 分流规则。
-4. `GEOIP,CN,no-resolve` → `➡️ 国内`，仅补充匹配已有真实目标 IP。
-5. `FINAL` → `🐟 漏网之鱼`（默认 `港台日新韩-自动`，也可手动选择 `DIRECT`）。
+2. Google、GitHub、Microsoft、游戏、流媒体等专用服务及测试工具规则。
+3. 国内纯域名规则 → `➡️ 国内`（默认 `DIRECT`）。
+4. 通用国外／Proxy／Docker 规则。
+5. `GEOIP,CN,no-resolve` → `➡️ 国内`，仅补充匹配已有真实目标 IP。
+6. `FINAL` → `🐟 漏网之鱼`（默认 `港台日新韩-自动`，也可手动选择 `DIRECT`）。
 
-国内域名规则在需要解析的 IP 规则前面；服务规则之后、FINAL 之前增加 `ruleset=➡️ 国内,[]GEOIP,CN,no-resolve`。直接使用真实 IP 或前面的规则已经取得真实 IP 时，才按 GeoIP 数据库进行国内补充匹配；只有域名且尚无真实 IP 时，不为这条规则主动解析，继续进入漏网之鱼。此规则不会撤销前面的规则已经触发的解析，也不保证数据库完整。兜底组只处理未命中的连接，不覆盖已经命中的服务规则。
+2026-11-29 已将 Microsoft 分组和国内规则顺序同步到全部六个模板。`Clash_wrt_cdn.ini` 保留 jsDelivr 规则源；普通 Clash／Quantumult X 保留国内纯域名列表；Quantumult X 保留图标及其专用模板设置。
+
+2026-11-28 已审计 `Clash_wrt.ini` 原有 36 个远程规则源：1,642 条目标 IP 规则均带 `no-resolve`；新加入的 Microsoft 列表不含目标 IP 规则。因此，在正常 Fake-IP 且没有真实目标 IP 的场景中，这些规则不会为了匹配而主动解析域名。此结论依赖转换结果保留标记，后续上游更新也需复核。详见 [原规则审计](reports/clash-wrt-rule-audit-2026-11-28.md) 和 [微软分类审计](reports/microsoft-rule-coverage-2026-11-28.md)。
+
+国内域名位于通用国外规则之前，使两者重叠的域名优先进入国内组；位于专用服务之后，使服务组可以单独控制其出口。专用服务组选择 `DIRECT` 时仍直连；已有真实 IP 时，前面的 IP 规则仍可能命中。
+
+所有 INI 都以 `GEOIP,CN,no-resolve` 和独立的 `FINAL` 结束。`no-resolve` 只禁止该规则主动解析，不会撤销前面已经发生的解析。只有域名且尚无真实 IP 时，末尾 GEOIP 不主动解析，未命中其他规则的连接进入漏网之鱼。
 
 | 配置文件 | 国内域名集合 | 目标 |
 | --- | --- | --- |
@@ -25,6 +32,14 @@ asdlokj1qpi23/subconverter forked from tindy2013/subconverter，区别是asdlokj
 | `Clash.ini`、`Template.ini`、`Clash_qx.ini` | blackmatrix7 China_Domain.yaml（clash-domain） | 兼容普通 Clash／Quantumult X；订阅重新转换时更新规则 |
 
 普通 Clash 和 Quantumult X 不使用 Mihomo 的 `GEOSITE` 指令；两类国内集合覆盖范围不完全相同。纯域名源不包含会提前触发解析的 IP 规则。`86400` 是 subconverter 的规则源刷新设置，不等于客户端自动更新订阅。
+
+## Microsoft 策略组
+
+所有六个模板中的 `🪟 Microsoft` 使用 blackmatrix7 的 `Microsoft.list`，默认 `DIRECT`，可手动选择现有地区／自动／手动代理组。它位于现有 GitHub 规则之后、国内和通用国外规则之前。2026-11-28 审计的 Microsoft 总表已覆盖当时 Bing、MicrosoftEdge、OneDrive、Teams 子表的匹配范围，无需为同一出口重复添加。
+
+GitHub 继续使用 `📘 GitHub`。Xbox 子表有两个 Microsoft 总表尚未覆盖的后缀；LinkedIn、Blizzard 也有独立规则。本次先建立微软总组，没有把这些不同业务自动归到默认直连的组。Copilot 子表含 OpenAI 和共享第三方服务，不能简单视作仅有微软域名的补充列表；以后拆分时需要逐项检查重叠和顺序。具体差异见 [微软分类审计](reports/microsoft-rule-coverage-2026-11-28.md)。
+
+单个 Microsoft 组只能统一切换已命中的请求。若某项业务需要固定代理，具体规则和独立组应放在 Microsoft 总规则前。流量规则不会自动修改 DNS 策略：保留 `nameserver-policy` 的 `geosite:cn` 时，重叠域名可能继续采用国内解析；切换到代理并要求代理解析的业务，应在 OpenClash 面板添加相应 DNS 例外。
 
 ## OpenClash DNS 配套设置
 
@@ -78,11 +93,20 @@ IPv6 注意：按当前 Mihomo 实现，对未被过滤的普通 Fake-IP 域名�
 
 ### 优先级及切换注意事项
 
-- 国内集合中的域名优先进入 `➡️ 国内`，可能覆盖后面的 SteamCN、Apple Music 等服务组。需要强制使用专用组的域名，应放在国内规则之前，并给同一域名添加 DNS 策略例外；不要简单把含有会触发解析的 IP 规则的整个服务列表移到前面。
+- 所有六个模板的专用服务规则均先于国内集合：Google、Microsoft、SteamCN、Apple Music 等重叠域名采用先命中的服务组，实际直连或代理由组选择决定。新增或调整服务规则时，应检查目标 IP 规则的 `no-resolve`，并为需要代理解析的重叠域名设置 DNS 例外。
 - 国内组或兜底组切为代理，只影响真正进入 Mihomo 的流量。启用了 OpenClash“绕过中国大陆 IPv6”时，部分大陆 IPv6 连接可能在进入内核前就被放行；要让组切换对它们生效，需要同时调整 IPv6 绕过设置。仓库不自动更改此开关。
 - Quantumult X 的 DNS 配置由该客户端另行管理；同步 INI 分组不代表它自动应用 OpenClash 的 DNS 策略。
 - 转换后确认存在 `GEOSITE,cn,➡️ 国内`（Mihomo 模板），并以 `GEOIP,CN,➡️ 国内,no-resolve` 和 `MATCH,🐟 漏网之鱼` 结尾；普通 Clash 模板应展开国内域名规则，不能出现 GEOSITE。Quantumult X 使用其对应的 GEOIP / FINAL 语法，由 subconverter 转换。
 - 更新路由器时先转换订阅，再应用配套 DNS 设置，确认策略组名完全一致。本文未声称已在实际路由器上做过性能或泄露测试。
+
+## 审计报告
+
+`reports/` 保存 2026-11-28 的检查快照，记录当时的源内容和实施范围；2026-11-29 的多模板同步以本 README 和当前 INI 为准。
+
+- `clash-wrt-rule-audit-2026-11-28.json`：36 个规则源的数量、类型、`no-resolve` 检查、来源校验及域名归属模拟。
+- `microsoft-rule-coverage-2026-11-28.json`：19 个相关分类的条目、覆盖关系、来源校验和代表域名匹配结果。
+
+两个 JSON 是程序可读的审计明细，同名 `.md` 是便于阅读的报告。它们不参与订阅转换，也不被 OpenClash 加载；仅用于保留检查依据。删除审计文件不会影响 INI 的运行，但会失去对应明细，并需清理文档中的报告链接。
 
 ## 本地检查
 

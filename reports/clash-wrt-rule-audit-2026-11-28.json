@@ -1,0 +1,4007 @@
+{
+  "auditDate": "2026-11-28",
+  "timezone": "Asia/Shanghai",
+  "profile": "Clash_wrt.ini",
+  "profileSha256": "88331c0b7e4f8dbcaa90af32e84007c5a61a3fb53153f20b619afe09b8ceee4e",
+  "scope": "36 active remote sources and 3 inline rules; comment-disabled sources excluded. Counts include duplicate entries across sources. Raw snapshots fetched over network; generated subscription and live router were not inspected.",
+  "totals": {
+    "remoteSources": 36,
+    "remoteRules": 48263,
+    "sourcesWithTargetIp": 16,
+    "sourcesWithoutTargetIp": 20,
+    "targetIpRules": 1642,
+    "missingNoResolve": 0,
+    "inlineTargetIpRules": 1,
+    "inlineTargetIpNoResolve": true
+  },
+  "geosite": {
+    "id": 37,
+    "url": "https://testingcf.jsdelivr.net/gh/Loyalsoldier/v2ray-rules-dat@release/geosite.dat",
+    "filename": "geosite.dat",
+    "binary": true,
+    "bytes": 11575481,
+    "sha256": "807f88fbdb144a41b3fc9fcb8a9d3fdbc45dee1e6c112a232cff91dda70f4055",
+    "lastModified": null,
+    "fetchedAt": "2026-11-28T13:35:50.040Z",
+    "cnEntries": 110258,
+    "typeCounts": {
+      "1": 8,
+      "2": 109688,
+      "3": 562
+    }
+  },
+  "sources": [
+    {
+      "id": 1,
+      "iniLine": 4,
+      "group": "⛔ 广告",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/AdvertisingLite/AdvertisingLite.list",
+      "snapshotFile": "01-AdvertisingLite.list",
+      "sha256": "7bf42a2a6f030da08eebff3a8cfa5a3d65dabbd1c1caff8ec807f26d858c5a27",
+      "fetchedAt": "2026-11-28T13:35:47.878Z",
+      "total": 38066,
+      "types": {
+        "DOMAIN": 23753,
+        "DOMAIN-SUFFIX": 13939,
+        "DOMAIN-KEYWORD": 187,
+        "IP-CIDR": 186,
+        "IP-CIDR6": 1
+      },
+      "targetIpRules": 187,
+      "missingNoResolve": [],
+      "otherRules": [],
+      "ipExamples": [
+        {
+          "line": 37890,
+          "text": "IP-CIDR,1.3.0.10/32,no-resolve"
+        },
+        {
+          "line": 37891,
+          "text": "IP-CIDR,10.72.25.0/24,no-resolve"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "iniLine": 10,
+      "group": "🚫 屏蔽",
+      "url": "https://raw.githubusercontent.com/W-Webber/Clash/refs/heads/master/list/Block.list",
+      "snapshotFile": "02-Block.list",
+      "sha256": "5c1c4032cfa7b0cf04944143bb20e64825d858e7c02f8b8f6939a4c5a27d6095",
+      "fetchedAt": "2026-11-28T13:35:47.234Z",
+      "total": 1,
+      "types": {
+        "DOMAIN-SUFFIX": 1
+      },
+      "targetIpRules": 0,
+      "missingNoResolve": [],
+      "otherRules": [],
+      "ipExamples": []
+    },
+    {
+      "id": 3,
+      "iniLine": 16,
+      "group": "🌏 Google & Gemini",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Google/Google.list",
+      "snapshotFile": "03-Google.list",
+      "sha256": "d563f32cb2c294860f4a70ccb63c9a49c3bf0fa27ff9e094f1368f2faf91595e",
+      "fetchedAt": "2026-11-28T13:35:47.113Z",
+      "total": 701,
+      "types": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 684,
+        "DOMAIN-KEYWORD": 5,
+        "IP-CIDR": 4,
+        "IP-CIDR6": 1,
+        "PROCESS-NAME": 6
+      },
+      "targetIpRules": 5,
+      "missingNoResolve": [],
+      "otherRules": [
+        {
+          "line": 707,
+          "text": "PROCESS-NAME,GoogleDriveFS.exe"
+        },
+        {
+          "line": 708,
+          "text": "PROCESS-NAME,com.android.vending"
+        },
+        {
+          "line": 709,
+          "text": "PROCESS-NAME,com.google.android.gms"
+        },
+        {
+          "line": 710,
+          "text": "PROCESS-NAME,com.google.android.gsf"
+        },
+        {
+          "line": 711,
+          "text": "PROCESS-NAME,com.google.android.play.games"
+        },
+        {
+          "line": 712,
+          "text": "PROCESS-NAME,BackupandSync"
+        }
+      ],
+      "ipExamples": [
+        {
+          "line": 702,
+          "text": "IP-CIDR,172.110.32.0/21,no-resolve"
+        },
+        {
+          "line": 703,
+          "text": "IP-CIDR,173.194.0.0/16,no-resolve"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "iniLine": 17,
+      "group": "🌏 Google & Gemini",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/GoogleDrive/GoogleDrive.list",
+      "snapshotFile": "04-GoogleDrive.list",
+      "sha256": "7a65da91de1a31482825b65cdb25482220f2f9d4914bde5ab6ac35fdd97a7a3b",
+      "fetchedAt": "2026-11-28T13:35:47.063Z",
+      "total": 6,
+      "types": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 4,
+        "PROCESS-NAME": 1
+      },
+      "targetIpRules": 0,
+      "missingNoResolve": [],
+      "otherRules": [
+        {
+          "line": 14,
+          "text": "PROCESS-NAME,BackupandSync"
+        }
+      ],
+      "ipExamples": []
+    },
+    {
+      "id": 5,
+      "iniLine": 18,
+      "group": "🌏 Google & Gemini",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/GoogleEarth/GoogleEarth.list",
+      "snapshotFile": "05-GoogleEarth.list",
+      "sha256": "1204beef8e1a628fca2a648301fe79fdb40cd2b3fbead3e6068bedfa908a9180",
+      "fetchedAt": "2026-11-28T13:35:47.103Z",
+      "total": 16,
+      "types": {
+        "DOMAIN-SUFFIX": 16
+      },
+      "targetIpRules": 0,
+      "missingNoResolve": [],
+      "otherRules": [],
+      "ipExamples": []
+    },
+    {
+      "id": 6,
+      "iniLine": 19,
+      "group": "🌏 Google & Gemini",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/GoogleFCM/GoogleFCM.list",
+      "snapshotFile": "06-GoogleFCM.list",
+      "sha256": "9794f848f2935db94be703f797921f8c512a1ddd213c20c47c1f884dccbd82ca",
+      "fetchedAt": "2026-11-28T13:35:47.067Z",
+      "total": 41,
+      "types": {
+        "DOMAIN": 15,
+        "IP-CIDR": 26
+      },
+      "targetIpRules": 26,
+      "missingNoResolve": [],
+      "otherRules": [],
+      "ipExamples": [
+        {
+          "line": 23,
+          "text": "IP-CIDR,108.177.125.188/32,no-resolve"
+        },
+        {
+          "line": 24,
+          "text": "IP-CIDR,142.250.10.188/32,no-resolve"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "iniLine": 20,
+      "group": "🌏 Google & Gemini",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/GoogleSearch/GoogleSearch.list",
+      "snapshotFile": "07-GoogleSearch.list",
+      "sha256": "c35c6a5350ca6b2c1fb15147cc92c23739592dea9715125f767ed9b507878ade",
+      "fetchedAt": "2026-11-28T13:35:47.103Z",
+      "total": 1,
+      "types": {
+        "DOMAIN-KEYWORD": 1
+      },
+      "targetIpRules": 0,
+      "missingNoResolve": [],
+      "otherRules": [],
+      "ipExamples": []
+    },
+    {
+      "id": 8,
+      "iniLine": 21,
+      "group": "🌏 Google & Gemini",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/GoogleVoice/GoogleVoice.list",
+      "snapshotFile": "08-GoogleVoice.list",
+      "sha256": "a3eee2e522719d448bd95bb3b55956d45166310f9780f57ff04b6e967a6f7b1c",
+      "fetchedAt": "2026-11-28T13:35:47.082Z",
+      "total": 1,
+      "types": {
+        "DOMAIN": 1
+      },
+      "targetIpRules": 0,
+      "missingNoResolve": [],
+      "otherRules": [],
+      "ipExamples": []
+    },
+    {
+      "id": 9,
+      "iniLine": 22,
+      "group": "🌏 Google & Gemini",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Gemini/Gemini.list",
+      "snapshotFile": "09-Gemini.list",
+      "sha256": "db8f69154426dca76792ab80b3ad6b0e2d078ebe0e52e76faec1724245a4ec49",
+      "fetchedAt": "2026-11-28T13:35:47.082Z",
+      "total": 13,
+      "types": {
+        "DOMAIN": 3,
+        "DOMAIN-SUFFIX": 7,
+        "DOMAIN-KEYWORD": 3
+      },
+      "targetIpRules": 0,
+      "missingNoResolve": [],
+      "otherRules": [],
+      "ipExamples": []
+    },
+    {
+      "id": 10,
+      "iniLine": 23,
+      "group": "🌏 Google & Gemini",
+      "url": "https://raw.githubusercontent.com/W-Webber/Clash/refs/heads/master/list/GeminiExt.list",
+      "snapshotFile": "10-GeminiExt.list",
+      "sha256": "e880bb8994ff3122e1efdf7483ce21b6d2141168c89ead3f9d3c52bb78a72ecc",
+      "fetchedAt": "2026-11-28T13:35:47.192Z",
+      "total": 1,
+      "types": {
+        "DOMAIN-SUFFIX": 1
+      },
+      "targetIpRules": 0,
+      "missingNoResolve": [],
+      "otherRules": [],
+      "ipExamples": []
+    },
+    {
+      "id": 11,
+      "iniLine": 26,
+      "group": "👽 OpenAI",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/OpenAI/OpenAI.list",
+      "snapshotFile": "11-OpenAI.list",
+      "sha256": "6f4047cdbf6953cf5d9b38c4ccd6da7bc6f1acb91b7a87134f25d5b8f5d2408b",
+      "fetchedAt": "2026-11-28T13:35:47.069Z",
+      "total": 35,
+      "types": {
+        "DOMAIN": 7,
+        "DOMAIN-SUFFIX": 24,
+        "DOMAIN-KEYWORD": 1,
+        "IP-CIDR": 2,
+        "IP-ASN": 1
+      },
+      "targetIpRules": 3,
+      "missingNoResolve": [],
+      "otherRules": [],
+      "ipExamples": [
+        {
+          "line": 43,
+          "text": "IP-CIDR,24.199.123.28/32,no-resolve"
+        },
+        {
+          "line": 44,
+          "text": "IP-CIDR,64.23.132.171/32,no-resolve"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "iniLine": 27,
+      "group": "👽 Claude",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Claude/Claude.list",
+      "snapshotFile": "12-Claude.list",
+      "sha256": "870e7e25d798e7f00338507f773b0eea4dfd15e25e9df0a27d5ae421ae1ab378",
+      "fetchedAt": "2026-11-28T13:35:47.058Z",
+      "total": 3,
+      "types": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 2
+      },
+      "targetIpRules": 0,
+      "missingNoResolve": [],
+      "otherRules": [],
+      "ipExamples": []
+    },
+    {
+      "id": 13,
+      "iniLine": 28,
+      "group": "🌏 Twitter & Grok",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Twitter/Twitter.list",
+      "snapshotFile": "13-Twitter.list",
+      "sha256": "64c836f2431ca0d4728cc545bb74280ee50c886e346040012e6cdd2f3eee3f97",
+      "fetchedAt": "2026-11-28T13:35:47.089Z",
+      "total": 33,
+      "types": {
+        "DOMAIN-SUFFIX": 26,
+        "DOMAIN-KEYWORD": 1,
+        "IP-CIDR": 6
+      },
+      "targetIpRules": 6,
+      "missingNoResolve": [],
+      "otherRules": [],
+      "ipExamples": [
+        {
+          "line": 36,
+          "text": "IP-CIDR,192.133.76.0/22,no-resolve"
+        },
+        {
+          "line": 37,
+          "text": "IP-CIDR,199.59.148.0/22,no-resolve"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "iniLine": 29,
+      "group": "🌏 Twitter & Grok",
+      "url": "https://raw.githubusercontent.com/W-Webber/Clash/refs/heads/master/list/GrokExt.list",
+      "snapshotFile": "14-GrokExt.list",
+      "sha256": "098756713ac3f6bd13331849cc5585c4c8c26fbd7363d9cf594d3c4952a33a6e",
+      "fetchedAt": "2026-11-28T13:35:47.200Z",
+      "total": 1,
+      "types": {
+        "DOMAIN-SUFFIX": 1
+      },
+      "targetIpRules": 0,
+      "missingNoResolve": [],
+      "otherRules": [],
+      "ipExamples": []
+    },
+    {
+      "id": 15,
+      "iniLine": 30,
+      "group": "🏠 GH",
+      "url": "https://raw.githubusercontent.com/W-Webber/Clash/refs/heads/master/list/GH.list",
+      "snapshotFile": "15-GH.list",
+      "sha256": "3d4715b94a6dc00d911ebc197a374327f605d16b1835e769e036e4e71b128d91",
+      "fetchedAt": "2026-11-28T13:35:47.193Z",
+      "total": 1,
+      "types": {
+        "DOMAIN-SUFFIX": 1
+      },
+      "targetIpRules": 0,
+      "missingNoResolve": [],
+      "otherRules": [],
+      "ipExamples": []
+    },
+    {
+      "id": 16,
+      "iniLine": 31,
+      "group": "🪐 API Hub",
+      "url": "https://raw.githubusercontent.com/W-Webber/Clash/refs/heads/master/list/APIHub.list",
+      "snapshotFile": "16-APIHub.list",
+      "sha256": "bd8f0825f622eacfaf4c1e281a2d85bc82ece39a5e8c858b6a59ffa468ae36fe",
+      "fetchedAt": "2026-11-28T13:35:47.200Z",
+      "total": 1,
+      "types": {
+        "DOMAIN-SUFFIX": 1
+      },
+      "targetIpRules": 0,
+      "missingNoResolve": [],
+      "otherRules": [],
+      "ipExamples": []
+    },
+    {
+      "id": 17,
+      "iniLine": 32,
+      "group": "📘 GitHub",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/GitHub/GitHub.list",
+      "snapshotFile": "17-GitHub.list",
+      "sha256": "ced8ab0ecda5775d04ec8ee6a57b282181108565331a6a1d85e9a26fee25d79b",
+      "fetchedAt": "2026-11-28T13:35:47.181Z",
+      "total": 31,
+      "types": {
+        "DOMAIN-SUFFIX": 30,
+        "DOMAIN-KEYWORD": 1
+      },
+      "targetIpRules": 0,
+      "missingNoResolve": [],
+      "otherRules": [],
+      "ipExamples": []
+    },
+    {
+      "id": 18,
+      "iniLine": 33,
+      "group": "👯‍♂️ TikTok",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/TikTok/TikTok.list",
+      "snapshotFile": "18-TikTok.list",
+      "sha256": "ddf8e51eadb481849cd8146e7f1b55143c5bac1d3399f706445d5996c613085f",
+      "fetchedAt": "2026-11-28T13:35:47.127Z",
+      "total": 35,
+      "types": {
+        "DOMAIN": 4,
+        "DOMAIN-SUFFIX": 28,
+        "DOMAIN-KEYWORD": 2,
+        "PROCESS-NAME": 1
+      },
+      "targetIpRules": 0,
+      "missingNoResolve": [],
+      "otherRules": [
+        {
+          "line": 44,
+          "text": "PROCESS-NAME,com.zhiliaoapp.musically"
+        }
+      ],
+      "ipExamples": []
+    },
+    {
+      "id": 19,
+      "iniLine": 34,
+      "group": "🙋 Telegram",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Telegram/Telegram.list",
+      "snapshotFile": "19-Telegram.list",
+      "sha256": "0e99a027795b51c495e3bd97c854b147898c5e598ece47bd79515a419aab25e1",
+      "fetchedAt": "2026-11-28T13:35:47.099Z",
+      "total": 46,
+      "types": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 22,
+        "DOMAIN-KEYWORD": 1,
+        "IP-CIDR": 6,
+        "IP-CIDR6": 4,
+        "PROCESS-NAME": 6,
+        "IP-ASN": 5
+      },
+      "targetIpRules": 15,
+      "missingNoResolve": [],
+      "otherRules": [
+        {
+          "line": 48,
+          "text": "PROCESS-NAME,Telegram.exe"
+        },
+        {
+          "line": 49,
+          "text": "PROCESS-NAME,nekox.messenger"
+        },
+        {
+          "line": 50,
+          "text": "PROCESS-NAME,org.telegram.messenger"
+        },
+        {
+          "line": 51,
+          "text": "PROCESS-NAME,telegram-desktop"
+        },
+        {
+          "line": 52,
+          "text": "PROCESS-NAME,tw.nekomimi.nekogram"
+        },
+        {
+          "line": 53,
+          "text": "PROCESS-NAME,xyz.nextalone.nagram"
+        }
+      ],
+      "ipExamples": [
+        {
+          "line": 38,
+          "text": "IP-CIDR,109.239.140.0/24,no-resolve"
+        },
+        {
+          "line": 39,
+          "text": "IP-CIDR,139.59.210.98/32,no-resolve"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "iniLine": 35,
+      "group": "🙋 Line",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Line/Line.list",
+      "snapshotFile": "20-Line.list",
+      "sha256": "d13bdaa601bdf37d20dfaf04c2561a06eb9067a81fcd407183730272a0264c92",
+      "fetchedAt": "2026-11-28T13:35:47.153Z",
+      "total": 24,
+      "types": {
+        "DOMAIN-SUFFIX": 8,
+        "IP-CIDR": 16
+      },
+      "targetIpRules": 16,
+      "missingNoResolve": [],
+      "otherRules": [],
+      "ipExamples": [
+        {
+          "line": 16,
+          "text": "IP-CIDR,103.2.28.0/22,no-resolve"
+        },
+        {
+          "line": 17,
+          "text": "IP-CIDR,119.235.224.0/21,no-resolve"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "iniLine": 36,
+      "group": "🎮 Nintendo",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Nintendo/Nintendo.list",
+      "snapshotFile": "21-Nintendo.list",
+      "sha256": "ca3cf3ea5051ed220c255fbccbdd93e477f1c558e26ada6bf3dbcc2ba0487da2",
+      "fetchedAt": "2026-11-28T13:35:47.080Z",
+      "total": 126,
+      "types": {
+        "DOMAIN-SUFFIX": 125,
+        "IP-CIDR": 1
+      },
+      "targetIpRules": 1,
+      "missingNoResolve": [],
+      "otherRules": [],
+      "ipExamples": [
+        {
+          "line": 133,
+          "text": "IP-CIDR,35.192.0.0/12,no-resolve"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "iniLine": 37,
+      "group": "🎮 SteamCN",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/SteamCN/SteamCN.list",
+      "snapshotFile": "22-SteamCN.list",
+      "sha256": "82c144434e9199c524d95caa8e3659c9f6f1de9fd23b223a58b5d3c821923936",
+      "fetchedAt": "2026-11-28T13:35:47.066Z",
+      "total": 17,
+      "types": {
+        "DOMAIN": 12,
+        "DOMAIN-SUFFIX": 5
+      },
+      "targetIpRules": 0,
+      "missingNoResolve": [],
+      "otherRules": [],
+      "ipExamples": []
+    },
+    {
+      "id": 23,
+      "iniLine": 38,
+      "group": "🎮 Steam",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Steam/Steam.list",
+      "snapshotFile": "23-Steam.list",
+      "sha256": "290ebccc4be56defc7d36f85d8c9777101548a4f2147ca29fe50b794c6a8dec7",
+      "fetchedAt": "2026-11-28T13:35:47.095Z",
+      "total": 69,
+      "types": {
+        "DOMAIN-SUFFIX": 54,
+        "DOMAIN-KEYWORD": 3,
+        "IP-CIDR": 12
+      },
+      "targetIpRules": 12,
+      "missingNoResolve": [],
+      "otherRules": [],
+      "ipExamples": [
+        {
+          "line": 66,
+          "text": "IP-CIDR,103.10.124.0/23,no-resolve"
+        },
+        {
+          "line": 67,
+          "text": "IP-CIDR,103.28.54.0/24,no-resolve"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "iniLine": 39,
+      "group": "🎮 Epic Games",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Epic/Epic.list",
+      "snapshotFile": "24-Epic.list",
+      "sha256": "8f5fcadadd967023aa81273803de80beb2ceadd9af4e9352b565b3b00ccf464d",
+      "fetchedAt": "2026-11-28T13:35:47.083Z",
+      "total": 15,
+      "types": {
+        "DOMAIN-SUFFIX": 15
+      },
+      "targetIpRules": 0,
+      "missingNoResolve": [],
+      "otherRules": [],
+      "ipExamples": []
+    },
+    {
+      "id": 25,
+      "iniLine": 40,
+      "group": "🎵 Apple Music",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleMusic/AppleMusic.list",
+      "snapshotFile": "25-AppleMusic.list",
+      "sha256": "75415ad38f805f78d18030886a0ff485562fab9a0a6cc24d84a4e707e7bad837",
+      "fetchedAt": "2026-11-28T13:35:47.208Z",
+      "total": 10,
+      "types": {
+        "DOMAIN": 6,
+        "DOMAIN-SUFFIX": 3,
+        "PROCESS-NAME": 1
+      },
+      "targetIpRules": 0,
+      "missingNoResolve": [],
+      "otherRules": [
+        {
+          "line": 18,
+          "text": "PROCESS-NAME,Music"
+        }
+      ],
+      "ipExamples": []
+    },
+    {
+      "id": 26,
+      "iniLine": 41,
+      "group": "📀 流媒体",
+      "url": "https://raw.githubusercontent.com/liandu2024/clash/refs/heads/main/list/YouTube.list",
+      "snapshotFile": "26-YouTube.list",
+      "sha256": "1649ffb28448c48559095bf492ec88db41d3f70d03b9012023469fe1b6a755f2",
+      "fetchedAt": "2026-11-28T13:35:47.127Z",
+      "total": 1,
+      "types": {
+        "IP-CIDR": 1
+      },
+      "targetIpRules": 1,
+      "missingNoResolve": [],
+      "otherRules": [],
+      "ipExamples": [
+        {
+          "line": 1,
+          "text": "IP-CIDR,199.16.158.0/24,no-resolve"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "iniLine": 42,
+      "group": "📀 流媒体",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTube/YouTube.list",
+      "snapshotFile": "27-YouTube.list",
+      "sha256": "a8e4819c3ee2ba71c06873769310ec012a3aa2e8fc54843168ae6edef6e75280",
+      "fetchedAt": "2026-11-28T13:35:47.103Z",
+      "total": 183,
+      "types": {
+        "DOMAIN-SUFFIX": 179,
+        "DOMAIN-KEYWORD": 1,
+        "IP-CIDR": 2,
+        "IP-CIDR6": 1
+      },
+      "targetIpRules": 3,
+      "missingNoResolve": [],
+      "otherRules": [],
+      "ipExamples": [
+        {
+          "line": 190,
+          "text": "IP-CIDR,172.110.32.0/21,no-resolve"
+        },
+        {
+          "line": 191,
+          "text": "IP-CIDR,216.73.80.0/20,no-resolve"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "iniLine": 43,
+      "group": "📀 流媒体",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/HBO/HBO.list",
+      "snapshotFile": "28-HBO.list",
+      "sha256": "74bf275159bfe78198aab5be922348893d8623f4d3531c039eefb898b0b9163a",
+      "fetchedAt": "2026-11-28T13:35:47.066Z",
+      "total": 48,
+      "types": {
+        "DOMAIN-SUFFIX": 47,
+        "PROCESS-NAME": 1
+      },
+      "targetIpRules": 0,
+      "missingNoResolve": [],
+      "otherRules": [
+        {
+          "line": 55,
+          "text": "PROCESS-NAME,com.hbo.hbonow"
+        }
+      ],
+      "ipExamples": []
+    },
+    {
+      "id": 29,
+      "iniLine": 44,
+      "group": "📀 流媒体",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Disney/Disney.list",
+      "snapshotFile": "29-Disney.list",
+      "sha256": "8ac935cbe8c975ce285879c098859b93badf309c0d321a55291f486c54820f9e",
+      "fetchedAt": "2026-11-28T13:35:47.135Z",
+      "total": 174,
+      "types": {
+        "DOMAIN-SUFFIX": 172,
+        "PROCESS-NAME": 2
+      },
+      "targetIpRules": 0,
+      "missingNoResolve": [],
+      "otherRules": [
+        {
+          "line": 180,
+          "text": "PROCESS-NAME,com.disney.datg.videoplatforms.android.abc"
+        },
+        {
+          "line": 181,
+          "text": "PROCESS-NAME,com.disney.disneyplus"
+        }
+      ],
+      "ipExamples": []
+    },
+    {
+      "id": 30,
+      "iniLine": 45,
+      "group": "📀 流媒体",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Netflix/Netflix.list",
+      "snapshotFile": "30-Netflix.list",
+      "sha256": "9ceac35682ac97d17223d90e08c4e56b52c072b1698d746a2d22444110318b57",
+      "fetchedAt": "2026-11-28T13:35:47.138Z",
+      "total": 1157,
+      "types": {
+        "DOMAIN": 3,
+        "DOMAIN-SUFFIX": 30,
+        "DOMAIN-KEYWORD": 4,
+        "IP-CIDR": 1115,
+        "IP-CIDR6": 4,
+        "PROCESS-NAME": 1
+      },
+      "targetIpRules": 1119,
+      "missingNoResolve": [],
+      "otherRules": [
+        {
+          "line": 1168,
+          "text": "PROCESS-NAME,com.netflix.mediaclient"
+        }
+      ],
+      "ipExamples": [
+        {
+          "line": 49,
+          "text": "IP-CIDR,103.87.204.0/22,no-resolve"
+        },
+        {
+          "line": 50,
+          "text": "IP-CIDR,107.23.255.0/26,no-resolve"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "iniLine": 46,
+      "group": "📀 流媒体",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Spotify/Spotify.list",
+      "snapshotFile": "31-Spotify.list",
+      "sha256": "0832138646a9425340a62743e0a1f847f681b571b1d28d07372a97dd6fd46efd",
+      "fetchedAt": "2026-11-28T13:35:47.142Z",
+      "total": 30,
+      "types": {
+        "DOMAIN": 6,
+        "DOMAIN-SUFFIX": 20,
+        "DOMAIN-KEYWORD": 1,
+        "IP-CIDR": 2,
+        "PROCESS-NAME": 1
+      },
+      "targetIpRules": 2,
+      "missingNoResolve": [],
+      "otherRules": [
+        {
+          "line": 40,
+          "text": "PROCESS-NAME,com.spotify.music"
+        }
+      ],
+      "ipExamples": [
+        {
+          "line": 38,
+          "text": "IP-CIDR,104.154.127.126/32,no-resolve"
+        },
+        {
+          "line": 39,
+          "text": "IP-CIDR,35.186.224.47/32,no-resolve"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "iniLine": 47,
+      "group": "🔧 测试工具",
+      "url": "https://raw.githubusercontent.com/liandu2024/clash/refs/heads/main/list/Check.list",
+      "snapshotFile": "32-Check.list",
+      "sha256": "19c9272be350f34fa3267f9fa048d012147e4689724c7dcda04a127588053b90",
+      "fetchedAt": "2026-11-28T13:35:47.054Z",
+      "total": 62,
+      "types": {
+        "IP-CIDR": 2,
+        "DOMAIN-SUFFIX": 58,
+        "DOMAIN": 2
+      },
+      "targetIpRules": 2,
+      "missingNoResolve": [],
+      "otherRules": [],
+      "ipExamples": [
+        {
+          "line": 1,
+          "text": "IP-CIDR,142.251.215.0/24,no-resolve"
+        },
+        {
+          "line": 72,
+          "text": "IP-CIDR,74.125.250.129/24,no-resolve"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "iniLine": 48,
+      "group": "🌍 国外",
+      "url": "https://raw.githubusercontent.com/liandu2024/clash/refs/heads/main/list/Proxy.list",
+      "snapshotFile": "33-Proxy.list",
+      "sha256": "8ba2b0bf760e795b4721a85cab160875691ed15de6b2b69ad4543bad5546d708",
+      "fetchedAt": "2026-11-28T13:35:47.114Z",
+      "total": 307,
+      "types": {
+        "IP-CIDR": 144,
+        "DOMAIN-SUFFIX": 163
+      },
+      "targetIpRules": 144,
+      "missingNoResolve": [],
+      "otherRules": [],
+      "ipExamples": [
+        {
+          "line": 5,
+          "text": "IP-CIDR,142.171.133.0/24,no-resolve"
+        },
+        {
+          "line": 6,
+          "text": "IP-CIDR,103.115.43.0/24,no-resolve"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "iniLine": 49,
+      "group": "🌍 国外",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Proxy/Proxy.list",
+      "snapshotFile": "34-Proxy.list",
+      "sha256": "9d64e0fe06a55eea536c999c9a05ef35734772c140bf33d38bbec5a69f361f38",
+      "fetchedAt": "2026-11-28T13:35:47.371Z",
+      "total": 6985,
+      "types": {
+        "DOMAIN": 9,
+        "DOMAIN-SUFFIX": 6850,
+        "DOMAIN-KEYWORD": 26,
+        "IP-CIDR": 96,
+        "IP-CIDR6": 4
+      },
+      "targetIpRules": 100,
+      "missingNoResolve": [],
+      "otherRules": [],
+      "ipExamples": [
+        {
+          "line": 6896,
+          "text": "IP-CIDR,1.201.0.0/24,no-resolve"
+        },
+        {
+          "line": 6897,
+          "text": "IP-CIDR,103.2.28.0/22,no-resolve"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "iniLine": 50,
+      "group": "🌍 国外",
+      "url": "https://raw.githubusercontent.com/W-Webber/Clash/refs/heads/master/list/Proxy.list",
+      "snapshotFile": "35-Proxy.list",
+      "sha256": "8dd18397063d72aa35c2c6e3f488f33751d41250fd13b98e59e6c03eba179d29",
+      "fetchedAt": "2026-11-28T13:35:47.208Z",
+      "total": 15,
+      "types": {
+        "DOMAIN-SUFFIX": 15
+      },
+      "targetIpRules": 0,
+      "missingNoResolve": [],
+      "otherRules": [],
+      "ipExamples": []
+    },
+    {
+      "id": 36,
+      "iniLine": 51,
+      "group": "🌍 国外",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Docker/Docker.list",
+      "snapshotFile": "36-Docker.list",
+      "sha256": "2a608ae68e9984677e76da00cf5d76a361e112e75fe5a5d27c65a5117aeadb31",
+      "fetchedAt": "2026-11-28T13:35:47.167Z",
+      "total": 7,
+      "types": {
+        "DOMAIN": 3,
+        "DOMAIN-SUFFIX": 4
+      },
+      "targetIpRules": 0,
+      "missingNoResolve": [],
+      "otherRules": [],
+      "ipExamples": []
+    }
+  ],
+  "inlines": [
+    {
+      "line": 13,
+      "text": "ruleset=➡️ 国内,[]GEOSITE,cn",
+      "group": "➡️ 国内",
+      "source": "[]GEOSITE,cn"
+    },
+    {
+      "line": 53,
+      "text": "ruleset=➡️ 国内,[]GEOIP,CN,no-resolve",
+      "group": "➡️ 国内",
+      "source": "[]GEOIP,CN,no-resolve"
+    },
+    {
+      "line": 54,
+      "text": "ruleset=🐟 漏网之鱼,[]FINAL",
+      "group": "🐟 漏网之鱼",
+      "source": "[]FINAL"
+    }
+  ],
+  "localRemoteChecks": [
+    {
+      "file": "list/Block.list",
+      "same": true
+    },
+    {
+      "file": "list/GeminiExt.list",
+      "same": true
+    },
+    {
+      "file": "list/GrokExt.list",
+      "same": true
+    },
+    {
+      "file": "list/GH.list",
+      "same": true
+    },
+    {
+      "file": "list/APIHub.list",
+      "same": true
+    },
+    {
+      "file": "list/Proxy.list",
+      "same": true
+    }
+  ],
+  "domainSimulation": {
+    "assumptions": "Normal Fake-IP domains, no existing real IP, no process match; preserve source order; keep advertising/block rules first; move cn immediately before inline GEOIP and FINAL. Evaluate domain, suffix and keyword rules. Finite witnesses only; do not enumerate all subdomains or regex-only witnesses.",
+    "candidateCount": 117025,
+    "changedCount": 333,
+    "changedByGroup": {
+      "🌏 Google & Gemini": 121,
+      "🎮 SteamCN": 16,
+      "🎵 Apple Music": 11,
+      "🌍 国外": 145,
+      "📀 流媒体": 3,
+      "📘 GitHub": 5,
+      "🔧 测试工具": 7,
+      "👽 OpenAI": 3,
+      "👯‍♂️ TikTok": 6,
+      "🎮 Nintendo": 12,
+      "🎮 Steam": 4
+    },
+    "changes": [
+      {
+        "domain": "2mdn-cn.net",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 17,
+        "rule": "DOMAIN-SUFFIX,2mdn-cn.net"
+      },
+      {
+        "domain": "admob-cn.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 23,
+        "rule": "DOMAIN-SUFFIX,admob-cn.com"
+      },
+      {
+        "domain": "alibaba.cdn.steampipe.steamcontent.com",
+        "before": "➡️ 国内",
+        "after": "🎮 SteamCN",
+        "source": "22-SteamCN.list",
+        "sourceId": 22,
+        "sourceLine": 22,
+        "rule": "DOMAIN-SUFFIX,steamcontent.com"
+      },
+      {
+        "domain": "amp-api-edge.music.apple.com",
+        "before": "➡️ 国内",
+        "after": "🎵 Apple Music",
+        "source": "25-AppleMusic.list",
+        "sourceId": 25,
+        "sourceLine": 17,
+        "rule": "DOMAIN-SUFFIX,music.apple.com"
+      },
+      {
+        "domain": "amp-api.music.apple.com",
+        "before": "➡️ 国内",
+        "after": "🎵 Apple Music",
+        "source": "25-AppleMusic.list",
+        "sourceId": 25,
+        "sourceLine": 17,
+        "rule": "DOMAIN-SUFFIX,music.apple.com"
+      },
+      {
+        "domain": "aod-ssl.itunes.apple.com",
+        "before": "➡️ 国内",
+        "after": "🎵 Apple Music",
+        "source": "25-AppleMusic.list",
+        "sourceId": 25,
+        "sourceLine": 9,
+        "rule": "DOMAIN,aod-ssl.itunes.apple.com"
+      },
+      {
+        "domain": "aod.itunes.apple.com",
+        "before": "➡️ 国内",
+        "after": "🎵 Apple Music",
+        "source": "25-AppleMusic.list",
+        "sourceId": 25,
+        "sourceLine": 10,
+        "rule": "DOMAIN,aod.itunes.apple.com"
+      },
+      {
+        "domain": "app-analytics-services.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 43,
+        "rule": "DOMAIN-SUFFIX,app-analytics-services.com"
+      },
+      {
+        "domain": "app-measurement-cn.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 44,
+        "rule": "DOMAIN-SUFFIX,app-measurement-cn.com"
+      },
+      {
+        "domain": "avail.googleflights.net",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 56,
+        "rule": "DOMAIN-SUFFIX,avail.googleflights.net"
+      },
+      {
+        "domain": "azuremigrate.download.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "azuremigratetest.download.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "azurestackhub.download.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "azurestackhubuat.download.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "beacons.gcp.gvt2.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 229,
+        "rule": "DOMAIN-SUFFIX,gcp.gvt2.com"
+      },
+      {
+        "domain": "beacons.gvt2.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 62,
+        "rule": "DOMAIN-SUFFIX,beacons.gvt2.com"
+      },
+      {
+        "domain": "beacons2.gvt2.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 63,
+        "rule": "DOMAIN-SUFFIX,beacons2.gvt2.com"
+      },
+      {
+        "domain": "beacons3.gvt2.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 64,
+        "rule": "DOMAIN-SUFFIX,beacons3.gvt2.com"
+      },
+      {
+        "domain": "bj1.api.bing.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 682,
+        "rule": "DOMAIN-SUFFIX,bing.com"
+      },
+      {
+        "domain": "c.android.clients.google.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 315,
+        "rule": "DOMAIN-SUFFIX,google.com"
+      },
+      {
+        "domain": "c.pki.goog",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 587,
+        "rule": "DOMAIN-SUFFIX,pki.goog"
+      },
+      {
+        "domain": "cache-management-prod.google.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 315,
+        "rule": "DOMAIN-SUFFIX,google.com"
+      },
+      {
+        "domain": "cache.pack.google.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 315,
+        "rule": "DOMAIN-SUFFIX,google.com"
+      },
+      {
+        "domain": "cbdstest.download.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "cdn.ampproject.org",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 36,
+        "rule": "DOMAIN-SUFFIX,ampproject.org"
+      },
+      {
+        "domain": "checkin.gstatic.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 516,
+        "rule": "DOMAIN-SUFFIX,gstatic.com"
+      },
+      {
+        "domain": "clickserve.cc-dt.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 168,
+        "rule": "DOMAIN-SUFFIX,clickserve.cc-dt.com"
+      },
+      {
+        "domain": "clickserve.dartsearch.net",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 193,
+        "rule": "DOMAIN-SUFFIX,dartsearch.net"
+      },
+      {
+        "domain": "clickserver.googleads.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 169,
+        "rule": "DOMAIN-SUFFIX,clickserver.googleads.com"
+      },
+      {
+        "domain": "clientservices.googleapis.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 466,
+        "rule": "DOMAIN-SUFFIX,googleapis.com"
+      },
+      {
+        "domain": "cn.widevine.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 673,
+        "rule": "DOMAIN-SUFFIX,widevine.com"
+      },
+      {
+        "domain": "collaborate.download.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "collaborateppe.download.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "connectivitycheck.gstatic.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 516,
+        "rule": "DOMAIN-SUFFIX,gstatic.com"
+      },
+      {
+        "domain": "crashlyticsreports-pa.googleapis.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 466,
+        "rule": "DOMAIN-SUFFIX,googleapis.com"
+      },
+      {
+        "domain": "crl.pki.goog",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 587,
+        "rule": "DOMAIN-SUFFIX,pki.goog"
+      },
+      {
+        "domain": "crls.pki.goog",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 587,
+        "rule": "DOMAIN-SUFFIX,pki.goog"
+      },
+      {
+        "domain": "csi.gstatic.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 516,
+        "rule": "DOMAIN-SUFFIX,gstatic.com"
+      },
+      {
+        "domain": "dartsearch-cn.net",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 192,
+        "rule": "DOMAIN-SUFFIX,dartsearch-cn.net"
+      },
+      {
+        "domain": "developer.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "dg-meta.video.google.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 315,
+        "rule": "DOMAIN-SUFFIX,google.com"
+      },
+      {
+        "domain": "dl.google.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 315,
+        "rule": "DOMAIN-SUFFIX,google.com"
+      },
+      {
+        "domain": "dl.l.google.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 315,
+        "rule": "DOMAIN-SUFFIX,google.com"
+      },
+      {
+        "domain": "doubleclick-cn.net",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 207,
+        "rule": "DOMAIN-SUFFIX,doubleclick-cn.net"
+      },
+      {
+        "domain": "download.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "download.mlcc.google.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 315,
+        "rule": "DOMAIN-SUFFIX,google.com"
+      },
+      {
+        "domain": "download.tensorflow.google.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 315,
+        "rule": "DOMAIN-SUFFIX,google.com"
+      },
+      {
+        "domain": "download.visualstudio.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "dreamspark.download.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "dreamsparkuat.download.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "fontfiles.googleapis.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 466,
+        "rule": "DOMAIN-SUFFIX,googleapis.com"
+      },
+      {
+        "domain": "fonts.googleapis.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 466,
+        "rule": "DOMAIN-SUFFIX,googleapis.com"
+      },
+      {
+        "domain": "fonts.gstatic.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 516,
+        "rule": "DOMAIN-SUFFIX,gstatic.com"
+      },
+      {
+        "domain": "g0.gstatic.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 516,
+        "rule": "DOMAIN-SUFFIX,gstatic.com"
+      },
+      {
+        "domain": "g1.gstatic.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 516,
+        "rule": "DOMAIN-SUFFIX,gstatic.com"
+      },
+      {
+        "domain": "g2.gstatic.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 516,
+        "rule": "DOMAIN-SUFFIX,gstatic.com"
+      },
+      {
+        "domain": "g3.gstatic.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 516,
+        "rule": "DOMAIN-SUFFIX,gstatic.com"
+      },
+      {
+        "domain": "gonglchuangl.net",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 255,
+        "rule": "DOMAIN-SUFFIX,gonglchuangl.net"
+      },
+      {
+        "domain": "gongyichuangyi.net",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 256,
+        "rule": "DOMAIN-SUFFIX,gongyichuangyi.net"
+      },
+      {
+        "domain": "google-analytics-cn.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 261,
+        "rule": "DOMAIN-SUFFIX,google-analytics-cn.com"
+      },
+      {
+        "domain": "google-analytics.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 262,
+        "rule": "DOMAIN-SUFFIX,google-analytics.com"
+      },
+      {
+        "domain": "googleanalytics.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 463,
+        "rule": "DOMAIN-SUFFIX,googleanalytics.com"
+      },
+      {
+        "domain": "googleapis-cn.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 464,
+        "rule": "DOMAIN-SUFFIX,googleapis-cn.com"
+      },
+      {
+        "domain": "googleapps-cn.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 467,
+        "rule": "DOMAIN-SUFFIX,googleapps-cn.com"
+      },
+      {
+        "domain": "googleflights-cn.net",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 485,
+        "rule": "DOMAIN-SUFFIX,googleflights-cn.net"
+      },
+      {
+        "domain": "googleoptimize-cn.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 489,
+        "rule": "DOMAIN-SUFFIX,googleoptimize-cn.com"
+      },
+      {
+        "domain": "googleoptimize.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 490,
+        "rule": "DOMAIN-SUFFIX,googleoptimize.com"
+      },
+      {
+        "domain": "googlesyndication-cn.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 499,
+        "rule": "DOMAIN-SUFFIX,googlesyndication-cn.com"
+      },
+      {
+        "domain": "googletagmanager-cn.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 501,
+        "rule": "DOMAIN-SUFFIX,googletagmanager-cn.com"
+      },
+      {
+        "domain": "googletagmanager.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 502,
+        "rule": "DOMAIN-SUFFIX,googletagmanager.com"
+      },
+      {
+        "domain": "googletagservices-cn.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 503,
+        "rule": "DOMAIN-SUFFIX,googletagservices-cn.com"
+      },
+      {
+        "domain": "googlevads-cn.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 507,
+        "rule": "DOMAIN-SUFFIX,googlevads-cn.com"
+      },
+      {
+        "domain": "gstatic-cn.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 514,
+        "rule": "DOMAIN-SUFFIX,gstatic-cn.com"
+      },
+      {
+        "domain": "gstaticadssl.l.google.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 315,
+        "rule": "DOMAIN-SUFFIX,google.com"
+      },
+      {
+        "domain": "gtm.oasisfeng.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 561,
+        "rule": "DOMAIN-SUFFIX,oasisfeng.com"
+      },
+      {
+        "domain": "i.pki.goog",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 587,
+        "rule": "DOMAIN-SUFFIX,pki.goog"
+      },
+      {
+        "domain": "itacademy.download.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "itacademyuat.download.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "js-cdn.music.apple.com",
+        "before": "➡️ 国内",
+        "after": "🎵 Apple Music",
+        "source": "25-AppleMusic.list",
+        "sourceId": 25,
+        "sourceLine": 17,
+        "rule": "DOMAIN-SUFFIX,music.apple.com"
+      },
+      {
+        "domain": "lex.download.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "lexuat.download.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "mbs.download.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "mpnbenefits.download.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "mpnbenefitsrtl.download.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "mpnbenefitsrtluat.download.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "msdn.download.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "msdprod-ad.download.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "msproduct.download.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "music.apple.com",
+        "before": "➡️ 国内",
+        "after": "🎵 Apple Music",
+        "source": "25-AppleMusic.list",
+        "sourceId": 25,
+        "sourceLine": 17,
+        "rule": "DOMAIN-SUFFIX,music.apple.com"
+      },
+      {
+        "domain": "musicstatus.music.apple.com",
+        "before": "➡️ 国内",
+        "after": "🎵 Apple Music",
+        "source": "25-AppleMusic.list",
+        "sourceId": 25,
+        "sourceLine": 17,
+        "rule": "DOMAIN-SUFFIX,music.apple.com"
+      },
+      {
+        "domain": "mvod.itunes.apple.com",
+        "before": "➡️ 国内",
+        "after": "🎵 Apple Music",
+        "source": "25-AppleMusic.list",
+        "sourceId": 25,
+        "sourceLine": 13,
+        "rule": "DOMAIN,mvod.itunes.apple.com"
+      },
+      {
+        "domain": "myvs.download.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "o.pki.goog",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 587,
+        "rule": "DOMAIN-SUFFIX,pki.goog"
+      },
+      {
+        "domain": "ocsp.pki.goog",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 587,
+        "rule": "DOMAIN-SUFFIX,pki.goog"
+      },
+      {
+        "domain": "oemsoc.download.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "oemsocuat.download.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "officecdn.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "officemkt.download.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "officemktuat.download.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "osrelease.download.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "pagead-googlehosted.l.google.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 315,
+        "rule": "DOMAIN-SUFFIX,google.com"
+      },
+      {
+        "domain": "performanceparameters.googleapis.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 466,
+        "rule": "DOMAIN-SUFFIX,googleapis.com"
+      },
+      {
+        "domain": "pki-goog.l.google.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 315,
+        "rule": "DOMAIN-SUFFIX,google.com"
+      },
+      {
+        "domain": "play.music.apple.com",
+        "before": "➡️ 国内",
+        "after": "🎵 Apple Music",
+        "source": "25-AppleMusic.list",
+        "sourceId": 25,
+        "sourceLine": 17,
+        "rule": "DOMAIN-SUFFIX,music.apple.com"
+      },
+      {
+        "domain": "prod-controlbe.floonet.goog",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 593,
+        "rule": "DOMAIN-SUFFIX,prod-controlbe.floonet.goog"
+      },
+      {
+        "domain": "prod-databe.floonet.goog",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 594,
+        "rule": "DOMAIN-SUFFIX,prod-databe.floonet.goog"
+      },
+      {
+        "domain": "prod.databe.floonet.goog",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 595,
+        "rule": "DOMAIN-SUFFIX,prod.databe.floonet.goog"
+      },
+      {
+        "domain": "qiao-cn.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 599,
+        "rule": "DOMAIN-SUFFIX,qiao-cn.com"
+      },
+      {
+        "domain": "qpx.googleflights.net",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 600,
+        "rule": "DOMAIN-SUFFIX,qpx.googleflights.net"
+      },
+      {
+        "domain": "recaptcha-cn.net",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 604,
+        "rule": "DOMAIN-SUFFIX,recaptcha-cn.net"
+      },
+      {
+        "domain": "recaptcha.net",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 605,
+        "rule": "DOMAIN-SUFFIX,recaptcha.net"
+      },
+      {
+        "domain": "redirector.bdn.dev",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 61,
+        "rule": "DOMAIN-SUFFIX,bdn.dev"
+      },
+      {
+        "domain": "redirector.c.chat.google.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 315,
+        "rule": "DOMAIN-SUFFIX,google.com"
+      },
+      {
+        "domain": "redirector.c.mail.google.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 315,
+        "rule": "DOMAIN-SUFFIX,google.com"
+      },
+      {
+        "domain": "redirector.c.pack.google.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 315,
+        "rule": "DOMAIN-SUFFIX,google.com"
+      },
+      {
+        "domain": "redirector.c.play.google.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 315,
+        "rule": "DOMAIN-SUFFIX,google.com"
+      },
+      {
+        "domain": "redirector.c.youtubeeducation.com",
+        "before": "➡️ 国内",
+        "after": "📀 流媒体",
+        "source": "27-YouTube.list",
+        "sourceId": 27,
+        "sourceLine": 174,
+        "rule": "DOMAIN-SUFFIX,youtubeeducation.com"
+      },
+      {
+        "domain": "redirector.gcpcdn.gvt1.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 607,
+        "rule": "DOMAIN-SUFFIX,redirector.gcpcdn.gvt1.com"
+      },
+      {
+        "domain": "redirector.gvt1.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 608,
+        "rule": "DOMAIN-SUFFIX,redirector.gvt1.com"
+      },
+      {
+        "domain": "redirector.offline-maps.gvt1.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 609,
+        "rule": "DOMAIN-SUFFIX,redirector.offline-maps.gvt1.com"
+      },
+      {
+        "domain": "redirector.snap.gvt1.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 610,
+        "rule": "DOMAIN-SUFFIX,redirector.snap.gvt1.com"
+      },
+      {
+        "domain": "redirector.xn--ngstr-lra8j.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 690,
+        "rule": "DOMAIN-SUFFIX,xn--ngstr-lra8j.com"
+      },
+      {
+        "domain": "rsm.download.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "safebrowsing-cache.google.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 315,
+        "rule": "DOMAIN-SUFFIX,google.com"
+      },
+      {
+        "domain": "safebrowsing.googleapis.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 466,
+        "rule": "DOMAIN-SUFFIX,googleapis.com"
+      },
+      {
+        "domain": "sdx.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "software.download.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "speedysub.music.apple.com",
+        "before": "➡️ 国内",
+        "after": "🎵 Apple Music",
+        "source": "25-AppleMusic.list",
+        "sourceId": 25,
+        "sourceLine": 17,
+        "rule": "DOMAIN-SUFFIX,music.apple.com"
+      },
+      {
+        "domain": "ssl-google-analytics.l.google.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 315,
+        "rule": "DOMAIN-SUFFIX,google.com"
+      },
+      {
+        "domain": "ssl.gstatic.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 516,
+        "rule": "DOMAIN-SUFFIX,gstatic.com"
+      },
+      {
+        "domain": "staging-controlbe.floonet.goog",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 625,
+        "rule": "DOMAIN-SUFFIX,staging-controlbe.floonet.goog"
+      },
+      {
+        "domain": "staging-databe.floonet.goog",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 626,
+        "rule": "DOMAIN-SUFFIX,staging-databe.floonet.goog"
+      },
+      {
+        "domain": "staging.databe.floonet.goog",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 627,
+        "rule": "DOMAIN-SUFFIX,staging.databe.floonet.goog"
+      },
+      {
+        "domain": "store.apple.com.edgekey.net",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 1693,
+        "rule": "DOMAIN-SUFFIX,edgekey.net"
+      },
+      {
+        "domain": "storecorefulfillment.download.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "storeedge.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "storeedgefd.dsx.mp.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "streamingaudio.itunes.apple.com",
+        "before": "➡️ 国内",
+        "after": "🎵 Apple Music",
+        "source": "25-AppleMusic.list",
+        "sourceId": 25,
+        "sourceLine": 14,
+        "rule": "DOMAIN,streamingaudio.itunes.apple.com"
+      },
+      {
+        "domain": "surface.download.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "surface.downloads.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "tac.googleapis.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 466,
+        "rule": "DOMAIN-SUFFIX,googleapis.com"
+      },
+      {
+        "domain": "tools.google.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 315,
+        "rule": "DOMAIN-SUFFIX,google.com"
+      },
+      {
+        "domain": "update.googleapis.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 466,
+        "rule": "DOMAIN-SUFFIX,googleapis.com"
+      },
+      {
+        "domain": "vlportal.download.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "volic.download.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "vscode.download.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "vz.download.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "wear.googleapis.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 466,
+        "rule": "DOMAIN-SUFFIX,googleapis.com"
+      },
+      {
+        "domain": "windbg.download.prss.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "www-google-analytics.l.google.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 315,
+        "rule": "DOMAIN-SUFFIX,google.com"
+      },
+      {
+        "domain": "www-googletagmanager.l.google.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 315,
+        "rule": "DOMAIN-SUFFIX,google.com"
+      },
+      {
+        "domain": "www.destinationurl.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 680,
+        "rule": "DOMAIN-SUFFIX,www.destinationurl.com"
+      },
+      {
+        "domain": "www.gstatic.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 516,
+        "rule": "DOMAIN-SUFFIX,gstatic.com"
+      },
+      {
+        "domain": "www.pxcc.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 681,
+        "rule": "DOMAIN-SUFFIX,www.pxcc.com"
+      },
+      {
+        "domain": "www.recaptcha-cn.net",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 604,
+        "rule": "DOMAIN-SUFFIX,recaptcha-cn.net"
+      },
+      {
+        "domain": "www.recaptcha.net",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 605,
+        "rule": "DOMAIN-SUFFIX,recaptcha.net"
+      },
+      {
+        "domain": "xz.pphimalayanrt.com",
+        "before": "➡️ 国内",
+        "after": "🎮 SteamCN",
+        "source": "22-SteamCN.list",
+        "sourceId": 22,
+        "sourceLine": 19,
+        "rule": "DOMAIN,xz.pphimalayanrt.com"
+      },
+      {
+        "domain": "265.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 16,
+        "rule": "DOMAIN-SUFFIX,265.com"
+      },
+      {
+        "domain": "2google.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 700,
+        "rule": "DOMAIN-KEYWORD,google"
+      },
+      {
+        "domain": "51drv.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 6870,
+        "rule": "DOMAIN-KEYWORD,1drv"
+      },
+      {
+        "domain": "51google.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 700,
+        "rule": "DOMAIN-KEYWORD,google"
+      },
+      {
+        "domain": "as.mr",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 466,
+        "rule": "DOMAIN-SUFFIX,as.mr"
+      },
+      {
+        "domain": "bianlei.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 655,
+        "rule": "DOMAIN-SUFFIX,bianlei.com"
+      },
+      {
+        "domain": "bilinovel.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 675,
+        "rule": "DOMAIN-SUFFIX,bilinovel.com"
+      },
+      {
+        "domain": "chinamule.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 1087,
+        "rule": "DOMAIN-SUFFIX,chinamule.com"
+      },
+      {
+        "domain": "chuizi.net",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 1143,
+        "rule": "DOMAIN-SUFFIX,chuizi.net"
+      },
+      {
+        "domain": "cnabc.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 1221,
+        "rule": "DOMAIN-SUFFIX,cnabc.com"
+      },
+      {
+        "domain": "drugoogle.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 700,
+        "rule": "DOMAIN-KEYWORD,google"
+      },
+      {
+        "domain": "eqoavtbu.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 6874,
+        "rule": "DOMAIN-KEYWORD,avtb"
+      },
+      {
+        "domain": "facebooksx.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 6879,
+        "rule": "DOMAIN-KEYWORD,facebook"
+      },
+      {
+        "domain": "furrybar.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 2160,
+        "rule": "DOMAIN-SUFFIX,furrybar.com"
+      },
+      {
+        "domain": "futu5.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 2169,
+        "rule": "DOMAIN-SUFFIX,futu5.com"
+      },
+      {
+        "domain": "futuau.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 2174,
+        "rule": "DOMAIN-SUFFIX,futuau.com"
+      },
+      {
+        "domain": "futuesop.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 2177,
+        "rule": "DOMAIN-SUFFIX,futuesop.com"
+      },
+      {
+        "domain": "futufin.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 2178,
+        "rule": "DOMAIN-SUFFIX,futufin.com"
+      },
+      {
+        "domain": "futuhn.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 2182,
+        "rule": "DOMAIN-SUFFIX,futuhn.com"
+      },
+      {
+        "domain": "futuniuniu.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 2185,
+        "rule": "DOMAIN-SUFFIX,futuniuniu.com"
+      },
+      {
+        "domain": "futunn.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 2186,
+        "rule": "DOMAIN-SUFFIX,futunn.com"
+      },
+      {
+        "domain": "futustatic.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 2189,
+        "rule": "DOMAIN-SUFFIX,futustatic.com"
+      },
+      {
+        "domain": "fututrade.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 2190,
+        "rule": "DOMAIN-SUFFIX,fututrade.com"
+      },
+      {
+        "domain": "fututrustee.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 2191,
+        "rule": "DOMAIN-SUFFIX,fututrustee.com"
+      },
+      {
+        "domain": "githubim.com",
+        "before": "➡️ 国内",
+        "after": "📘 GitHub",
+        "source": "17-GitHub.list",
+        "sourceId": 17,
+        "sourceLine": 38,
+        "rule": "DOMAIN-KEYWORD,github"
+      },
+      {
+        "domain": "githubshare.com",
+        "before": "➡️ 国内",
+        "after": "📘 GitHub",
+        "source": "17-GitHub.list",
+        "sourceId": 17,
+        "sourceLine": 38,
+        "rule": "DOMAIN-KEYWORD,github"
+      },
+      {
+        "domain": "globalsign.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 2356,
+        "rule": "DOMAIN-SUFFIX,globalsign.com"
+      },
+      {
+        "domain": "google-hub.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 700,
+        "rule": "DOMAIN-KEYWORD,google"
+      },
+      {
+        "domain": "googlebbs.net",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 700,
+        "rule": "DOMAIN-KEYWORD,google"
+      },
+      {
+        "domain": "googlenav.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 700,
+        "rule": "DOMAIN-KEYWORD,google"
+      },
+      {
+        "domain": "googleppy.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 700,
+        "rule": "DOMAIN-KEYWORD,google"
+      },
+      {
+        "domain": "googlevoice.org",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 700,
+        "rule": "DOMAIN-KEYWORD,google"
+      },
+      {
+        "domain": "googleyixia.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 700,
+        "rule": "DOMAIN-KEYWORD,google"
+      },
+      {
+        "domain": "gvt1-cn.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 521,
+        "rule": "DOMAIN-SUFFIX,gvt1-cn.com"
+      },
+      {
+        "domain": "gvt2-cn.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 522,
+        "rule": "DOMAIN-SUFFIX,gvt2-cn.com"
+      },
+      {
+        "domain": "happy-vpn.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 2539,
+        "rule": "DOMAIN-SUFFIX,happy-vpn.com"
+      },
+      {
+        "domain": "hechaji.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 2562,
+        "rule": "DOMAIN-SUFFIX,hechaji.com"
+      },
+      {
+        "domain": "hellogithub.com",
+        "before": "➡️ 国内",
+        "after": "📘 GitHub",
+        "source": "17-GitHub.list",
+        "sourceId": 17,
+        "sourceLine": 38,
+        "rule": "DOMAIN-KEYWORD,github"
+      },
+      {
+        "domain": "heyuedi.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 2594,
+        "rule": "DOMAIN-SUFFIX,heyuedi.com"
+      },
+      {
+        "domain": "hiwifi.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 2634,
+        "rule": "DOMAIN-SUFFIX,hiwifi.com"
+      },
+      {
+        "domain": "hotcoin.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 2723,
+        "rule": "DOMAIN-SUFFIX,hotcoin.com"
+      },
+      {
+        "domain": "icntv.xyz",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 2847,
+        "rule": "DOMAIN-SUFFIX,icntv.xyz"
+      },
+      {
+        "domain": "iddddg.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 2854,
+        "rule": "DOMAIN-SUFFIX,iddddg.com"
+      },
+      {
+        "domain": "imags-google.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 700,
+        "rule": "DOMAIN-KEYWORD,google"
+      },
+      {
+        "domain": "ipip.net",
+        "before": "➡️ 国内",
+        "after": "🔧 测试工具",
+        "source": "32-Check.list",
+        "sourceId": 32,
+        "sourceLine": 5,
+        "rule": "DOMAIN-SUFFIX,ipip.net"
+      },
+      {
+        "domain": "istarshine.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3021,
+        "rule": "DOMAIN-SUFFIX,istarshine.com"
+      },
+      {
+        "domain": "itigerup.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3037,
+        "rule": "DOMAIN-SUFFIX,itigerup.com"
+      },
+      {
+        "domain": "itzmx.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "33-Proxy.list",
+        "sourceId": 33,
+        "sourceLine": 205,
+        "rule": "DOMAIN-SUFFIX,itzmx.com"
+      },
+      {
+        "domain": "jiepang.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3112,
+        "rule": "DOMAIN-SUFFIX,jiepang.com"
+      },
+      {
+        "domain": "kkgithub.com",
+        "before": "➡️ 国内",
+        "after": "📘 GitHub",
+        "source": "17-GitHub.list",
+        "sourceId": 17,
+        "sourceLine": 38,
+        "rule": "DOMAIN-KEYWORD,github"
+      },
+      {
+        "domain": "laohu8.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3311,
+        "rule": "DOMAIN-SUFFIX,laohu8.com"
+      },
+      {
+        "domain": "lbctrl.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3323,
+        "rule": "DOMAIN-SUFFIX,lbctrl.com"
+      },
+      {
+        "domain": "lbkrs.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3324,
+        "rule": "DOMAIN-SUFFIX,lbkrs.com"
+      },
+      {
+        "domain": "ldmnq.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "33-Proxy.list",
+        "sourceId": 33,
+        "sourceLine": 265,
+        "rule": "DOMAIN-SUFFIX,ldmnq.com"
+      },
+      {
+        "domain": "ldplayer.net",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3325,
+        "rule": "DOMAIN-SUFFIX,ldplayer.net"
+      },
+      {
+        "domain": "lidecheng.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3373,
+        "rule": "DOMAIN-SUFFIX,lidecheng.com"
+      },
+      {
+        "domain": "liuhanyu.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3415,
+        "rule": "DOMAIN-SUFFIX,liuhanyu.com"
+      },
+      {
+        "domain": "liuxiaotong.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3418,
+        "rule": "DOMAIN-SUFFIX,liuxiaotong.com"
+      },
+      {
+        "domain": "manhuaren.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3537,
+        "rule": "DOMAIN-SUFFIX,manhuaren.com"
+      },
+      {
+        "domain": "moomoo.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3776,
+        "rule": "DOMAIN-SUFFIX,moomoo.com"
+      },
+      {
+        "domain": "moomooequity.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3777,
+        "rule": "DOMAIN-SUFFIX,moomooequity.com"
+      },
+      {
+        "domain": "moomootrustee.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3778,
+        "rule": "DOMAIN-SUFFIX,moomootrustee.com"
+      },
+      {
+        "domain": "nanzao.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3922,
+        "rule": "DOMAIN-SUFFIX,nanzao.com"
+      },
+      {
+        "domain": "netbirds.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3962,
+        "rule": "DOMAIN-SUFFIX,netbirds.com"
+      },
+      {
+        "domain": "oklink.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 4202,
+        "rule": "DOMAIN-SUFFIX,oklink.com"
+      },
+      {
+        "domain": "openai-hub.com",
+        "before": "➡️ 国内",
+        "after": "👽 OpenAI",
+        "source": "11-OpenAI.list",
+        "sourceId": 11,
+        "sourceLine": 42,
+        "rule": "DOMAIN-KEYWORD,openai"
+      },
+      {
+        "domain": "openai.wf",
+        "before": "➡️ 国内",
+        "after": "👽 OpenAI",
+        "source": "11-OpenAI.list",
+        "sourceId": 11,
+        "sourceLine": 42,
+        "rule": "DOMAIN-KEYWORD,openai"
+      },
+      {
+        "domain": "openailab.com",
+        "before": "➡️ 国内",
+        "after": "👽 OpenAI",
+        "source": "11-OpenAI.list",
+        "sourceId": 11,
+        "sourceLine": 42,
+        "rule": "DOMAIN-KEYWORD,openai"
+      },
+      {
+        "domain": "opus-gaming.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 4268,
+        "rule": "DOMAIN-SUFFIX,opus-gaming.com"
+      },
+      {
+        "domain": "ozxw.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 4313,
+        "rule": "DOMAIN-SUFFIX,ozxw.com"
+      },
+      {
+        "domain": "piaohua.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "33-Proxy.list",
+        "sourceId": 33,
+        "sourceLine": 333,
+        "rule": "DOMAIN-SUFFIX,piaohua.com"
+      },
+      {
+        "domain": "powercx.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 4551,
+        "rule": "DOMAIN-SUFFIX,powercx.com"
+      },
+      {
+        "domain": "qingmail.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 699,
+        "rule": "DOMAIN-KEYWORD,gmail"
+      },
+      {
+        "domain": "rcolab.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "09-Gemini.list",
+        "sourceId": 9,
+        "sourceLine": 19,
+        "rule": "DOMAIN-KEYWORD,colab"
+      },
+      {
+        "domain": "sci-hub.ee",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 6887,
+        "rule": "DOMAIN-KEYWORD,sci-hub"
+      },
+      {
+        "domain": "sci-hub.shop",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 6887,
+        "rule": "DOMAIN-KEYWORD,sci-hub"
+      },
+      {
+        "domain": "snssdk.com",
+        "before": "➡️ 国内",
+        "after": "👯‍♂️ TikTok",
+        "source": "18-TikTok.list",
+        "sourceId": 18,
+        "sourceLine": 30,
+        "rule": "DOMAIN-SUFFIX,snssdk.com"
+      },
+      {
+        "domain": "steamchina.com",
+        "before": "➡️ 国内",
+        "after": "🎮 SteamCN",
+        "source": "22-SteamCN.list",
+        "sourceId": 22,
+        "sourceLine": 21,
+        "rule": "DOMAIN-SUFFIX,steamchina.com"
+      },
+      {
+        "domain": "suningmail.com",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 699,
+        "rule": "DOMAIN-KEYWORD,gmail"
+      },
+      {
+        "domain": "surge.run",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 5367,
+        "rule": "DOMAIN-SUFFIX,surge.run"
+      },
+      {
+        "domain": "talk853.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 5436,
+        "rule": "DOMAIN-SUFFIX,talk853.com"
+      },
+      {
+        "domain": "tb-whatsapp.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 6894,
+        "rule": "DOMAIN-KEYWORD,whatsapp"
+      },
+      {
+        "domain": "telegramtoke.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 6890,
+        "rule": "DOMAIN-KEYWORD,telegram"
+      },
+      {
+        "domain": "thaicn.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 5530,
+        "rule": "DOMAIN-SUFFIX,thaicn.com"
+      },
+      {
+        "domain": "tigerbbs.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 5698,
+        "rule": "DOMAIN-SUFFIX,tigerbbs.com"
+      },
+      {
+        "domain": "tigerbrokers.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 5699,
+        "rule": "DOMAIN-SUFFIX,tigerbrokers.com"
+      },
+      {
+        "domain": "tigerbrokers.net",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 5700,
+        "rule": "DOMAIN-SUFFIX,tigerbrokers.net"
+      },
+      {
+        "domain": "tigerfintech.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 5702,
+        "rule": "DOMAIN-SUFFIX,tigerfintech.com"
+      },
+      {
+        "domain": "tik-tokapi.com",
+        "before": "➡️ 国内",
+        "after": "👯‍♂️ TikTok",
+        "source": "18-TikTok.list",
+        "sourceId": 18,
+        "sourceLine": 31,
+        "rule": "DOMAIN-SUFFIX,tik-tokapi.com"
+      },
+      {
+        "domain": "tiktoknewaccount.com",
+        "before": "➡️ 国内",
+        "after": "👯‍♂️ TikTok",
+        "source": "18-TikTok.list",
+        "sourceId": 18,
+        "sourceLine": 43,
+        "rule": "DOMAIN-KEYWORD,tiktok"
+      },
+      {
+        "domain": "tiktokrow-cdn.com",
+        "before": "➡️ 国内",
+        "after": "👯‍♂️ TikTok",
+        "source": "18-TikTok.list",
+        "sourceId": 18,
+        "sourceLine": 43,
+        "rule": "DOMAIN-KEYWORD,tiktok"
+      },
+      {
+        "domain": "ttwebview.com",
+        "before": "➡️ 国内",
+        "after": "👯‍♂️ TikTok",
+        "source": "18-TikTok.list",
+        "sourceId": 18,
+        "sourceLine": 41,
+        "rule": "DOMAIN-SUFFIX,ttwebview.com"
+      },
+      {
+        "domain": "ubnt.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 6006,
+        "rule": "DOMAIN-SUFFIX,ubnt.com"
+      },
+      {
+        "domain": "vpser.net",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 6282,
+        "rule": "DOMAIN-SUFFIX,vpser.net"
+      },
+      {
+        "domain": "wbrks.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 6347,
+        "rule": "DOMAIN-SUFFIX,wbrks.com"
+      },
+      {
+        "domain": "webclose-whatsapp.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 6894,
+        "rule": "DOMAIN-KEYWORD,whatsapp"
+      },
+      {
+        "domain": "wenweipo.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 6394,
+        "rule": "DOMAIN-SUFFIX,wenweipo.com"
+      },
+      {
+        "domain": "wmsjsteam.com",
+        "before": "➡️ 国内",
+        "after": "🎮 SteamCN",
+        "source": "22-SteamCN.list",
+        "sourceId": 22,
+        "sourceLine": 18,
+        "rule": "DOMAIN,wmsjsteam.com"
+      },
+      {
+        "domain": "wujie.net",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 6540,
+        "rule": "DOMAIN-SUFFIX,wujie.net"
+      },
+      {
+        "domain": "xiaohu8.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 6595,
+        "rule": "DOMAIN-SUFFIX,xiaohu8.com"
+      },
+      {
+        "domain": "youtube-dubbing.com",
+        "before": "➡️ 国内",
+        "after": "📀 流媒体",
+        "source": "27-YouTube.list",
+        "sourceId": 27,
+        "sourceLine": 189,
+        "rule": "DOMAIN-KEYWORD,youtube"
+      },
+      {
+        "domain": "zhijianfengyi.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 6817,
+        "rule": "DOMAIN-SUFFIX,zhijianfengyi.com"
+      },
+      {
+        "domain": "th.bing.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 682,
+        "rule": "DOMAIN-SUFFIX,bing.com"
+      },
+      {
+        "domain": "r.bing.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 682,
+        "rule": "DOMAIN-SUFFIX,bing.com"
+      },
+      {
+        "domain": "ccmdls.adobe.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 220,
+        "rule": "DOMAIN-SUFFIX,adobe.com"
+      },
+      {
+        "domain": "cn.bing.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 682,
+        "rule": "DOMAIN-SUFFIX,bing.com"
+      },
+      {
+        "domain": "cn.bing.net",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 683,
+        "rule": "DOMAIN-SUFFIX,bing.net"
+      },
+      {
+        "domain": "www.redhat.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 4771,
+        "rule": "DOMAIN-SUFFIX,redhat.com"
+      },
+      {
+        "domain": "dcg.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "ditu.live.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3419,
+        "rule": "DOMAIN-SUFFIX,live.com"
+      },
+      {
+        "domain": "st.dl.pinyuncloud.com",
+        "before": "➡️ 国内",
+        "after": "🎮 SteamCN",
+        "source": "22-SteamCN.list",
+        "sourceId": 22,
+        "sourceLine": 14,
+        "rule": "DOMAIN,st.dl.pinyuncloud.com"
+      },
+      {
+        "domain": "vulcan.dl.playstation.net",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 4497,
+        "rule": "DOMAIN-SUFFIX,playstation.net"
+      },
+      {
+        "domain": "cn.mm.bing.net",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 683,
+        "rule": "DOMAIN-SUFFIX,bing.net"
+      },
+      {
+        "domain": "dcn01.ps5.update.playstation.net",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 4497,
+        "rule": "DOMAIN-SUFFIX,playstation.net"
+      },
+      {
+        "domain": "dl.delivery.mp.microsoft.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3664,
+        "rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "domain": "gst.prod.dl.playstation.net",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 4497,
+        "rule": "DOMAIN-SUFFIX,playstation.net"
+      },
+      {
+        "domain": "sgst.prod.dl.playstation.net",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 4497,
+        "rule": "DOMAIN-SUFFIX,playstation.net"
+      },
+      {
+        "domain": "dcn01.ps4.update.playstation.net",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 4497,
+        "rule": "DOMAIN-SUFFIX,playstation.net"
+      },
+      {
+        "domain": "gs2.ww.prod.dl.playstation.net",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 4497,
+        "rule": "DOMAIN-SUFFIX,playstation.net"
+      },
+      {
+        "domain": "g.cn",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 224,
+        "rule": "DOMAIN-SUFFIX,g.cn"
+      },
+      {
+        "domain": "gkecnapps.cn",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 241,
+        "rule": "DOMAIN-SUFFIX,gkecnapps.cn"
+      },
+      {
+        "domain": "google.cn",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 290,
+        "rule": "DOMAIN-SUFFIX,google.cn"
+      },
+      {
+        "domain": "googleapis.cn",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 465,
+        "rule": "DOMAIN-SUFFIX,googleapis.cn"
+      },
+      {
+        "domain": "googlecnapps.cn",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 474,
+        "rule": "DOMAIN-SUFFIX,googlecnapps.cn"
+      },
+      {
+        "domain": "gstatic.cn",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 515,
+        "rule": "DOMAIN-SUFFIX,gstatic.cn"
+      },
+      {
+        "domain": "gstaticcnapps.cn",
+        "before": "➡️ 国内",
+        "after": "🌏 Google & Gemini",
+        "source": "03-Google.list",
+        "sourceId": 3,
+        "sourceLine": 517,
+        "rule": "DOMAIN-SUFFIX,gstaticcnapps.cn"
+      },
+      {
+        "domain": "github-avatars.oss-cn-hongkong.aliyuncs.com",
+        "before": "➡️ 国内",
+        "after": "📘 GitHub",
+        "source": "17-GitHub.list",
+        "sourceId": 17,
+        "sourceLine": 13,
+        "rule": "DOMAIN-SUFFIX,github-avatars.oss-cn-hongkong.aliyuncs.com"
+      },
+      {
+        "domain": "trae-api-sg.mchost.guru",
+        "before": "➡️ 国内",
+        "after": "👯‍♂️ TikTok",
+        "source": "18-TikTok.list",
+        "sourceId": 18,
+        "sourceLine": 13,
+        "rule": "DOMAIN,trae-api-sg.mchost.guru"
+      },
+      {
+        "domain": "legendofzelda.cn",
+        "before": "➡️ 国内",
+        "after": "🎮 Nintendo",
+        "source": "21-Nintendo.list",
+        "sourceId": 21,
+        "sourceLine": 28,
+        "rule": "DOMAIN-SUFFIX,legendofzelda.cn"
+      },
+      {
+        "domain": "legendofzelda.com.cn",
+        "before": "➡️ 国内",
+        "after": "🎮 Nintendo",
+        "source": "21-Nintendo.list",
+        "sourceId": 21,
+        "sourceLine": 29,
+        "rule": "DOMAIN-SUFFIX,legendofzelda.com.cn"
+      },
+      {
+        "domain": "mariokart.cn",
+        "before": "➡️ 国内",
+        "after": "🎮 Nintendo",
+        "source": "21-Nintendo.list",
+        "sourceId": 21,
+        "sourceLine": 32,
+        "rule": "DOMAIN-SUFFIX,mariokart.cn"
+      },
+      {
+        "domain": "mariokart.com.cn",
+        "before": "➡️ 国内",
+        "after": "🎮 Nintendo",
+        "source": "21-Nintendo.list",
+        "sourceId": 21,
+        "sourceLine": 33,
+        "rule": "DOMAIN-SUFFIX,mariokart.com.cn"
+      },
+      {
+        "domain": "miitomo.com.cn",
+        "before": "➡️ 国内",
+        "after": "🎮 Nintendo",
+        "source": "21-Nintendo.list",
+        "sourceId": 21,
+        "sourceLine": 38,
+        "rule": "DOMAIN-SUFFIX,miitomo.com.cn"
+      },
+      {
+        "domain": "nintendolabo.cn",
+        "before": "➡️ 国内",
+        "after": "🎮 Nintendo",
+        "source": "21-Nintendo.list",
+        "sourceId": 21,
+        "sourceLine": 72,
+        "rule": "DOMAIN-SUFFIX,nintendolabo.cn"
+      },
+      {
+        "domain": "nintendoswitch.cn",
+        "before": "➡️ 国内",
+        "after": "🎮 Nintendo",
+        "source": "21-Nintendo.list",
+        "sourceId": 21,
+        "sourceLine": 76,
+        "rule": "DOMAIN-SUFFIX,nintendoswitch.cn"
+      },
+      {
+        "domain": "nintendoswitch.com.cn",
+        "before": "➡️ 国内",
+        "after": "🎮 Nintendo",
+        "source": "21-Nintendo.list",
+        "sourceId": 21,
+        "sourceLine": 78,
+        "rule": "DOMAIN-SUFFIX,nintendoswitch.com.cn"
+      },
+      {
+        "domain": "supermariobros.com.cn",
+        "before": "➡️ 国内",
+        "after": "🎮 Nintendo",
+        "source": "21-Nintendo.list",
+        "sourceId": 21,
+        "sourceLine": 111,
+        "rule": "DOMAIN-SUFFIX,supermariobros.com.cn"
+      },
+      {
+        "domain": "supersmashbros.cn",
+        "before": "➡️ 国内",
+        "after": "🎮 Nintendo",
+        "source": "21-Nintendo.list",
+        "sourceId": 21,
+        "sourceLine": 115,
+        "rule": "DOMAIN-SUFFIX,supersmashbros.cn"
+      },
+      {
+        "domain": "supersmashbros.com.cn",
+        "before": "➡️ 国内",
+        "after": "🎮 Nintendo",
+        "source": "21-Nintendo.list",
+        "sourceId": 21,
+        "sourceLine": 116,
+        "rule": "DOMAIN-SUFFIX,supersmashbros.com.cn"
+      },
+      {
+        "domain": "xn--mts47c3w9b1qr.cn",
+        "before": "➡️ 国内",
+        "after": "🎮 Nintendo",
+        "source": "21-Nintendo.list",
+        "sourceId": 21,
+        "sourceLine": 130,
+        "rule": "DOMAIN-SUFFIX,xn--mts47c3w9b1qr.cn"
+      },
+      {
+        "domain": "csgo.wmsj.cn",
+        "before": "➡️ 国内",
+        "after": "🎮 SteamCN",
+        "source": "22-SteamCN.list",
+        "sourceId": 22,
+        "sourceLine": 8,
+        "rule": "DOMAIN,csgo.wmsj.cn"
+      },
+      {
+        "domain": "dl.steam.clngaa.com",
+        "before": "➡️ 国内",
+        "after": "🎮 SteamCN",
+        "source": "22-SteamCN.list",
+        "sourceId": 22,
+        "sourceLine": 9,
+        "rule": "DOMAIN,dl.steam.clngaa.com"
+      },
+      {
+        "domain": "dl.steam.ksyna.com",
+        "before": "➡️ 国内",
+        "after": "🎮 SteamCN",
+        "source": "22-SteamCN.list",
+        "sourceId": 22,
+        "sourceLine": 10,
+        "rule": "DOMAIN,dl.steam.ksyna.com"
+      },
+      {
+        "domain": "dota2.wmsj.cn",
+        "before": "➡️ 国内",
+        "after": "🎮 SteamCN",
+        "source": "22-SteamCN.list",
+        "sourceId": 22,
+        "sourceLine": 11,
+        "rule": "DOMAIN,dota2.wmsj.cn"
+      },
+      {
+        "domain": "st.dl.bscstorage.net",
+        "before": "➡️ 国内",
+        "after": "🎮 SteamCN",
+        "source": "22-SteamCN.list",
+        "sourceId": 22,
+        "sourceLine": 12,
+        "rule": "DOMAIN,st.dl.bscstorage.net"
+      },
+      {
+        "domain": "st.dl.eccdnx.com",
+        "before": "➡️ 国内",
+        "after": "🎮 SteamCN",
+        "source": "22-SteamCN.list",
+        "sourceId": 22,
+        "sourceLine": 13,
+        "rule": "DOMAIN,st.dl.eccdnx.com"
+      },
+      {
+        "domain": "steampowered.com.8686c.com",
+        "before": "➡️ 国内",
+        "after": "🎮 SteamCN",
+        "source": "22-SteamCN.list",
+        "sourceId": 22,
+        "sourceLine": 16,
+        "rule": "DOMAIN,steampowered.com.8686c.com"
+      },
+      {
+        "domain": "steamstatic.com.8686c.com",
+        "before": "➡️ 国内",
+        "after": "🎮 SteamCN",
+        "source": "22-SteamCN.list",
+        "sourceId": 22,
+        "sourceLine": 17,
+        "rule": "DOMAIN,steamstatic.com.8686c.com"
+      },
+      {
+        "domain": "cdn-ali.content.steamchina.com",
+        "before": "➡️ 国内",
+        "after": "🎮 SteamCN",
+        "source": "22-SteamCN.list",
+        "sourceId": 22,
+        "sourceLine": 21,
+        "rule": "DOMAIN-SUFFIX,steamchina.com"
+      },
+      {
+        "domain": "cdn-qc.content.steamchina.com",
+        "before": "➡️ 国内",
+        "after": "🎮 SteamCN",
+        "source": "22-SteamCN.list",
+        "sourceId": 22,
+        "sourceLine": 21,
+        "rule": "DOMAIN-SUFFIX,steamchina.com"
+      },
+      {
+        "domain": "cdn-ws.content.steamchina.com",
+        "before": "➡️ 国内",
+        "after": "🎮 SteamCN",
+        "source": "22-SteamCN.list",
+        "sourceId": 22,
+        "sourceLine": 21,
+        "rule": "DOMAIN-SUFFIX,steamchina.com"
+      },
+      {
+        "domain": "steam.apac.qtlglb.com",
+        "before": "➡️ 国内",
+        "after": "🎮 Steam",
+        "source": "23-Steam.list",
+        "sourceId": 23,
+        "sourceLine": 28,
+        "rule": "DOMAIN-SUFFIX,steam.apac.qtlglb.com"
+      },
+      {
+        "domain": "steam.eca.qtlglb.com",
+        "before": "➡️ 国内",
+        "after": "🎮 Steam",
+        "source": "23-Steam.list",
+        "sourceId": 23,
+        "sourceLine": 33,
+        "rule": "DOMAIN-SUFFIX,steam.eca.qtlglb.com"
+      },
+      {
+        "domain": "steam.naeu.qtlglb.com",
+        "before": "➡️ 国内",
+        "after": "🎮 Steam",
+        "source": "23-Steam.list",
+        "sourceId": 23,
+        "sourceLine": 34,
+        "rule": "DOMAIN-SUFFIX,steam.naeu.qtlglb.com"
+      },
+      {
+        "domain": "steam.ru.qtlglb.com",
+        "before": "➡️ 国内",
+        "after": "🎮 Steam",
+        "source": "23-Steam.list",
+        "sourceId": 23,
+        "sourceLine": 35,
+        "rule": "DOMAIN-SUFFIX,steam.ru.qtlglb.com"
+      },
+      {
+        "domain": "ggpht.cn",
+        "before": "➡️ 国内",
+        "after": "📀 流媒体",
+        "source": "27-YouTube.list",
+        "sourceId": 27,
+        "sourceLine": 10,
+        "rule": "DOMAIN-SUFFIX,ggpht.cn"
+      },
+      {
+        "domain": "whois.pconline.com.cn",
+        "before": "➡️ 国内",
+        "after": "🔧 测试工具",
+        "source": "32-Check.list",
+        "sourceId": 32,
+        "sourceLine": 4,
+        "rule": "DOMAIN-SUFFIX,whois.pconline.com.cn"
+      },
+      {
+        "domain": "b0.upaiyun.com",
+        "before": "➡️ 国内",
+        "after": "🔧 测试工具",
+        "source": "32-Check.list",
+        "sourceId": 32,
+        "sourceLine": 6,
+        "rule": "DOMAIN-SUFFIX,b0.upaiyun.com"
+      },
+      {
+        "domain": "ipw.cn",
+        "before": "➡️ 国内",
+        "after": "🔧 测试工具",
+        "source": "32-Check.list",
+        "sourceId": 32,
+        "sourceLine": 13,
+        "rule": "DOMAIN-SUFFIX,ipw.cn"
+      },
+      {
+        "domain": "speedtest.cn",
+        "before": "➡️ 国内",
+        "after": "🔧 测试工具",
+        "source": "32-Check.list",
+        "sourceId": 32,
+        "sourceLine": 23,
+        "rule": "DOMAIN-SUFFIX,speedtest.cn"
+      },
+      {
+        "domain": "ustc.edu.cn",
+        "before": "➡️ 国内",
+        "after": "🔧 测试工具",
+        "source": "32-Check.list",
+        "sourceId": 32,
+        "sourceLine": 24,
+        "rule": "DOMAIN-SUFFIX,ustc.edu.cn"
+      },
+      {
+        "domain": "ip111.cn",
+        "before": "➡️ 国内",
+        "after": "🔧 测试工具",
+        "source": "32-Check.list",
+        "sourceId": 32,
+        "sourceLine": 57,
+        "rule": "DOMAIN-SUFFIX,ip111.cn"
+      },
+      {
+        "domain": "bbs.tuitui.info",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 596,
+        "rule": "DOMAIN-SUFFIX,bbs.tuitui.info"
+      },
+      {
+        "domain": "c.mi.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 893,
+        "rule": "DOMAIN-SUFFIX,c.mi.com"
+      },
+      {
+        "domain": "cg.play-analytics.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 1016,
+        "rule": "DOMAIN-SUFFIX,cg.play-analytics.com"
+      },
+      {
+        "domain": "futu.cn",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 2161,
+        "rule": "DOMAIN-SUFFIX,futu.cn"
+      },
+      {
+        "domain": "futubull.cn",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 2175,
+        "rule": "DOMAIN-SUFFIX,futubull.cn"
+      },
+      {
+        "domain": "hasi.wang",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 2543,
+        "rule": "DOMAIN-SUFFIX,hasi.wang"
+      },
+      {
+        "domain": "longportapp.cn",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 3459,
+        "rule": "DOMAIN-SUFFIX,longportapp.cn"
+      },
+      {
+        "domain": "openapi-quote.longbridge.cn",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 4249,
+        "rule": "DOMAIN-SUFFIX,openapi-quote.longbridge.cn"
+      },
+      {
+        "domain": "openapi-trade.longbridge.cn",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 4250,
+        "rule": "DOMAIN-SUFFIX,openapi-trade.longbridge.cn"
+      },
+      {
+        "domain": "openapi.longbridge.cn",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 4251,
+        "rule": "DOMAIN-SUFFIX,openapi.longbridge.cn"
+      },
+      {
+        "domain": "schwab.com.cn",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 4924,
+        "rule": "DOMAIN-SUFFIX,schwab.com.cn"
+      },
+      {
+        "domain": "shortconn.im.qcloud.com",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 5046,
+        "rule": "DOMAIN-SUFFIX,shortconn.im.qcloud.com"
+      },
+      {
+        "domain": "tigerbbs.cn",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 5697,
+        "rule": "DOMAIN-SUFFIX,tigerbbs.cn"
+      },
+      {
+        "domain": "zhijianfengyi.cn",
+        "before": "➡️ 国内",
+        "after": "🌍 国外",
+        "source": "34-Proxy.list",
+        "sourceId": 34,
+        "sourceLine": 6816,
+        "rule": "DOMAIN-SUFFIX,zhijianfengyi.cn"
+      }
+    ]
+  },
+  "verification": {
+    "independentFirstMatchChecks": 336,
+    "mismatches": 0
+  },
+  "recommendation": "DNS-trigger audit permits moving cn later. Prefer placing cn after explicit service rules and before broad foreign/Proxy rules if service precedence is desired; full relocation also changes Microsoft download and other cn overlap domains. Keep narrow Google exceptions if minimal behavior change is preferred.",
+  "limits": [
+    "Remote sources and GeoSite may change after this snapshot.",
+    "Subconverter may cache, deduplicate or transform rules; actual final YAML not inspected.",
+    "Router GeoSite version, policy selections and nameserver-policy content were not obtained.",
+    "No latency measurement or live DNS/connection trace was performed.",
+    "No configuration or existing tests were changed."
+  ]
+}
